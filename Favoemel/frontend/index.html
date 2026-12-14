@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favo&Mel</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐝 Favo&Mel</h1>
+            <p>CATÁLOGO DE PRODUTOS</p>
+        </header>
+
+        <table>
+            <thead>
+                <td>Id</td>
+                <td>Produto</td>
+                <td>Preço</td>
+                <td>Estoque</td>
+                <td>Ações</td>
+            </thead>
+            <tbody id="corpo"></tbody>
+        </table>
+
+        <div class="forms">
+            <h2>Cadastrar Produto</h2>
+            
+
+            <label>Produto:</label>
+            <input type="text" id="produto" placeholder="Digite o produto">
+
+            <label>Preço(R$):</label>
+            <input type="number" id="preco" placeholder="Digite o valor">
+
+            <label>Estoque:</label>
+            <input type="number" id="estoque" placeholder="Digite a quantidade">
+
+            <button id="btnEnviar" class="btnEnviar">Enviar</button>
+            
+        </div>
+    </div>
+    <script src="index.js" defer></script>
+</body>
+</html>

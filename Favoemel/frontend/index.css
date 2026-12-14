@@ -1,0 +1,124 @@
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #176B32;
+    background-color: #FFF9D9;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFD84D;
+    width: 75%;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px;
+}
+
+table {
+    border-radius: 8px;
+    border-collapse: collapse;
+    overflow: hidden;
+    color: #176B32;
+    background-color: white;
+    margin: 35px;
+}
+
+thead {
+    background-color: #176B32;
+    color: white;
+    text-align: center;
+}
+
+thead th {
+    padding: 10px 12px;
+}
+
+tbody td {
+    text-align: left;
+    padding: 7px 12px;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #FFF3A6;
+}
+
+tbody tr:nth-child(even) {
+    background-color: white;
+}
+
+tbody tr:hover {
+    background-color: #FCE58A;
+}
+
+input {
+    width: 150%;
+    padding: 9px;
+    border-radius: 7px;
+    border: 1px solid #D6B642;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: 2px solid #176B32;
+}
+
+.forms {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+    gap: 10px;
+}
+
+.btnEditar {
+    background-color: #218838;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.btnExcluir {
+    background-color: #D93636;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.btnEnviar {
+    background-color: #176B32;
+    color: white;
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.btnEditar:hover, .btnEnviar:hover {
+    background-color: #104D25;
+}
+
+.btnExcluir:hover {
+    background-color: #A82020;
+}
